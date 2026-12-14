@@ -6,9 +6,8 @@ import (
 )
 
 func handler(w http.ResponseWriter, r *http.Request) {
-  data, err := os.ReadFile("reports/" + r.URL.Query().Get("file"))
-  if err != nil {
-    http.Error(w, "not found", http.StatusNotFound)
+    reports := map[string]string{"q1"}
+  if !ok
     return
   }
   w.write(data)
